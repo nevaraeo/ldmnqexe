@@ -83,7 +83,7 @@
       <article class="article">
 
         <section aria-labelledby="causes">
-          <h2 id="causes">卡顿的常见成因</h2>
+          <h2 id="causes">雷电模拟器卡顿掉帧的常见成因</h2>
           <p>正式着手优化之前，先梳理雷电模拟器卡顿的主要成因，有助于对症施策、迅速定位问题：</p>
           <ul>
             <li><strong>CPU 虚拟化未启用：</strong>这是最普遍也最易被忽视的成因。未启用 VT/SVM 时，模拟器只能以软件方式模拟 CPU 指令，效率极低，直接导致帧率偏低、响应迟缓。</li>
@@ -98,7 +98,7 @@
         </section>
 
         <section aria-labelledby="fix-steps">
-          <h2 id="fix-steps">优化方案：逐步提升流畅度</h2>
+          <h2 id="fix-steps">雷电模拟器卡顿优化方案：十步提升流畅度</h2>
           <p>以下 10 项优化措施按收益由高到低排列，建议自第一步起依次执行，每完成一步即测试流畅度，直至达到满意效果。</p>
           <ol class="steps">
             <li>
@@ -145,7 +145,7 @@
         </section>
 
         <section aria-labelledby="config-table">
-          <h2 id="config-table">推荐配置对照表</h2>
+          <h2 id="config-table">雷电模拟器推荐配置与设置对照表</h2>
           <p>请依据电脑的硬件档次，选取相应的雷电模拟器设置参数，作为优化的起点：</p>
           <div class="table-wrap">
             <table>
@@ -205,14 +205,14 @@
         </section>
 
         <section aria-labelledby="win11-note">
-          <h2 id="win11-note">Windows 11 用户的额外注意事项</h2>
+          <h2 id="win11-note">Windows 11 用户卡顿优化的额外注意事项</h2>
           <p>Windows 11 默认启用了 Hyper-V 平台与内存完整性（Core Isolation）功能，二者会与雷电模拟器争抢虚拟化资源，致使 VT 无法被模拟器正常调用。即便 BIOS 中已启用 VT，也可能出现冲突报错。</p>
           <p>解决方法：在「Windows 功能」中取消勾选 Hyper-V，并在「Windows 安全中心 → 设备安全性 → 内核隔离」中关闭内存完整性，重启电脑后即可解决绝大多数冲突。详细操作步骤可参阅 <a href="/ldplayer-windows-11/">Windows 11 版本使用指南</a> 与 <a href="/tutorials/enable-vt-for-ldplayer/">开启 VT 教程中的 Windows 11 章节</a>。</p>
           <div class="tip"><p><strong>官方提示：</strong>完成上述设置后，Windows 11 下的雷电模拟器性能与 Windows 10 基本一致，无需因系统版本而担忧。</p></div>
         </section>
 
         <section aria-labelledby="faq">
-          <h2 id="faq">常见问题 FAQ</h2>
+          <h2 id="faq">雷电模拟器卡顿优化常见问题（FAQ）</h2>
           <div class="faq">
             <div class="faq-item">
               <h3>雷电模拟器卡顿最常见的根源是什么？</h3>
@@ -253,7 +253,7 @@
         </section>
 
         <section aria-labelledby="related">
-          <h2 id="related">相关推荐</h2>
+          <h2 id="related">相关推荐阅读</h2>
           <div class="grid grid-3">
             <div class="card link"><span class="kicker">必读</span><h3><a class="stretched" href="/tutorials/enable-vt-for-ldplayer/">如何开启 VT 虚拟化</a></h3><p>优化的首要步骤，附详尽 BIOS 设置说明。</p></div>
             <div class="card link"><span class="kicker">入门</span><h3><a class="stretched" href="/tutorials/how-to-install-ldplayer/">如何安装雷电模拟器</a></h3><p>从下载到首次启动的完整官方指南。</p></div>
