@@ -3,13 +3,19 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ldmnqexe.com/</loc>
-    <lastmod>2026-05-24</lastmod>
+    <lastmod>2026-06-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://ldmnqexe.com/assets/hero.webp</image:loc>
       <image:title>雷电模拟器 LDPlayer 安卓模拟器电脑版</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://ldmnqexe.com/download/</loc>
+    <lastmod>2026-06-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://ldmnqexe.com/ldplayer-for-pc/</loc>

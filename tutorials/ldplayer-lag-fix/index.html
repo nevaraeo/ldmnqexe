@@ -34,7 +34,7 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://ldmnqexe.com/"},{"@type":"ListItem","position":2,"name":"卡顿优化","item":"https://ldmnqexe.com/tutorials/ldplayer-lag-fix/"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"雷电模拟器 LDPlayer","alternateName":"LDPlayer Android Emulator","operatingSystem":"Windows 11, Windows 10, Windows 8.1, Windows 7","applicationCategory":"GameApplication","applicationSubCategory":"Android Emulator","softwareVersion":"14","fileSize":"570MB","inLanguage":"zh-CN","url":"https://ldmnqexe.com/tutorials/ldplayer-lag-fix/","downloadUrl":"https://ldmnqexe.com/#download","screenshot":"https://ldmnqexe.com/assets/hero.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"雷电模拟器"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"雷电模拟器 LDPlayer","alternateName":"LDPlayer Android Emulator","operatingSystem":"Windows 11, Windows 10, Windows 8.1, Windows 7","applicationCategory":"GameApplication","applicationSubCategory":"Android Emulator","softwareVersion":"14","fileSize":"570MB","inLanguage":"zh-CN","url":"https://ldmnqexe.com/tutorials/ldplayer-lag-fix/","downloadUrl":"https://ldmnqexe.com/download/","screenshot":"https://ldmnqexe.com/assets/hero.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"雷电模拟器"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"雷电模拟器卡顿最常见的根源是什么？","acceptedAnswer":{"@type":"Answer","text":"最常见的根源是 CPU 虚拟化（VT/SVM）未启用，使模拟器无法使用硬件加速。其次包括 CPU 核心与内存分配不合理、分辨率过高、显卡驱动过旧、后台程序占用过多资源，以及使用机械硬盘导致加载缓慢等。"}},{"@type":"Question","name":"低配电脑能否流畅运行雷电模拟器？","acceptedAnswer":{"@type":"Answer","text":"通过合理优化，低配电脑同样可以获得更流畅的体验：启用 VT 是首要步骤，其次将分辨率降至 720p、把帧率限制在 30fps、切换至 OpenGL 渲染模式，并关闭后台不必要的程序，上述措施组合使用效果尤为明显。"}},{"@type":"Question","name":"CPU 核心与内存应如何分配才合理？","acceptedAnswer":{"@type":"Answer","text":"通常建议将分配给模拟器的 CPU 核心数设为实际物理核心数的一半（4 核电脑分配 2 核），内存设为 2～4GB，且不超过系统总内存的 50%。分配过多反而会使 Windows 系统自身资源紧张。"}},{"@type":"Question","name":"OpenGL 与 DirectX 渲染模式有何区别？该如何选择？","acceptedAnswer":{"@type":"Answer","text":"OpenGL 兼容性更广，适配大多数显卡；DirectX 在部分 Nvidia 显卡上性能更佳。建议优先尝试 DirectX，若出现花屏或崩溃则切回 OpenGL。当前多数用户默认使用 OpenGL 即可获得稳定表现。"}},{"@type":"Question","name":"雷电模拟器发热明显应如何处理？","acceptedAnswer":{"@type":"Answer","text":"发热通常由 CPU/GPU 满载引起。可降低帧率上限（如从 60fps 降至 30fps）、调低游戏画质、开启模拟器的帧率限制功能，同时确保电脑散热通风良好并清理风扇积尘。笔记本建议搭配散热垫使用。"}},{"@type":"Question","name":"杀毒软件是否会导致雷电模拟器卡顿？","acceptedAnswer":{"@type":"Answer","text":"有可能。杀毒软件的实时扫描有时会检查模拟器的磁盘读写操作，从而产生明显延迟。可将雷电模拟器的安装目录加入杀毒软件的排除/信任列表，或在游戏时暂停实时防护（用毕后记得重新开启）。"}}]}
@@ -258,7 +258,7 @@
             <div class="card link"><span class="kicker">必读</span><h3><a class="stretched" href="/tutorials/enable-vt-for-ldplayer/">如何开启 VT 虚拟化</a></h3><p>优化的首要步骤，附详尽 BIOS 设置说明。</p></div>
             <div class="card link"><span class="kicker">入门</span><h3><a class="stretched" href="/tutorials/how-to-install-ldplayer/">如何安装雷电模拟器</a></h3><p>从下载到首次启动的完整官方指南。</p></div>
             <div class="card link"><span class="kicker">兼容</span><h3><a class="stretched" href="/ldplayer-windows-11/">Windows 11 专版指南</a></h3><p>Win11 兼容设置与冲突处理方法。</p></div>
-            <div class="card link"><span class="kicker">下载</span><h3><a class="stretched" href="/#download">雷电模拟器下载</a></h3><p>获取最新版官方安装包，保持版本最新。</p></div>
+            <div class="card link"><span class="kicker">下载</span><h3><a class="stretched" href="/download/">雷电模拟器下载</a></h3><p>获取最新版官方安装包，保持版本最新。</p></div>
             <div class="card link"><span class="kicker">游戏</span><h3><a class="stretched" href="/games/free-fire-on-pc/">Free Fire 电脑版</a></h3><p>低配同样流畅吃鸡的优化技巧。</p></div>
             <div class="card link"><span class="kicker">游戏</span><h3><a class="stretched" href="/games/cod-mobile-on-pc/">COD Mobile 电脑版</a></h3><p>键鼠映射与帧率优化设置要点。</p></div>
           </div>
@@ -278,7 +278,7 @@
         <div class="widget">
           <h2>相关下载</h2>
           <ul>
-            <li><a href="/#download">雷电模拟器下载</a></li>
+            <li><a href="/download/">雷电模拟器下载</a></li>
             <li><a href="/ldplayer-for-pc/">电脑版详情</a></li>
             <li><a href="/ldplayer-windows-11/">Windows 11 版本</a></li>
             <li><a href="/ldplayer-9/">雷电模拟器 9</a></li>
@@ -311,7 +311,7 @@
       <div class="footer-col">
         <h3>下载</h3>
         <ul>
-          <li><a href="/#download">雷电模拟器下载</a></li>
+          <li><a href="/download/">雷电模拟器下载</a></li>
           <li><a href="/ldplayer-for-pc/">电脑版下载</a></li>
           <li><a href="/ldplayer-windows-11/">Windows 11 版</a></li>
           <li><a href="/ldplayer-9/">雷电模拟器 9</a></li>

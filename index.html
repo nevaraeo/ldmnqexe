@@ -43,7 +43,7 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://ldmnqexe.com/"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"雷电模拟器 LDPlayer","alternateName":"LDPlayer Android Emulator","operatingSystem":"Windows 11, Windows 10, Windows 8.1, Windows 7","applicationCategory":"GameApplication","applicationSubCategory":"Android Emulator","softwareVersion":"14","fileSize":"570MB","inLanguage":"zh-CN","url":"https://ldmnqexe.com/","downloadUrl":"https://ldmnqexe.com/#download","screenshot":"https://ldmnqexe.com/assets/hero.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"雷电模拟器"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"雷电模拟器 LDPlayer","alternateName":"LDPlayer Android Emulator","operatingSystem":"Windows 11, Windows 10, Windows 8.1, Windows 7","applicationCategory":"GameApplication","applicationSubCategory":"Android Emulator","softwareVersion":"14","fileSize":"570MB","inLanguage":"zh-CN","url":"https://ldmnqexe.com/","downloadUrl":"https://ldmnqexe.com/download/","screenshot":"https://ldmnqexe.com/assets/hero.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"雷电模拟器"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"雷电模拟器是免费的吗？","acceptedAnswer":{"@type":"Answer","text":"雷电模拟器（LDPlayer）是一款完全免费的安卓模拟器。下载、安装以及多开、按键映射、宏命令、高帧率模式等核心功能均无需付费，没有强制订阅或使用时长限制。"}},{"@type":"Question","name":"雷电模拟器安全吗？","acceptedAnswer":{"@type":"Answer","text":"安全。雷电模拟器安装包带有官方数字签名，不含恶意代码。请通过官方网站等可信渠道下载，并保持系统杀毒软件开启；个别杀毒软件对虚拟化驱动的误报属于正常现象，并非真实威胁。"}},{"@type":"Question","name":"雷电模拟器需要开启 VT 吗？","acceptedAnswer":{"@type":"Answer","text":"强烈建议开启。启用 CPU 虚拟化技术（Intel VT-x / AMD SVM）后，雷电模拟器的启动速度、游戏帧率与多开稳定性都会显著提升，是充分发挥性能的关键设置。"}},{"@type":"Question","name":"雷电模拟器支持 Windows 11 吗？","acceptedAnswer":{"@type":"Answer","text":"完整支持。最新版 LDPlayer 14 已针对 Windows 11 深度适配，并兼容 Windows 11、Windows 10、Windows 8.1 与 Windows 7。在 Windows 11 上建议关闭与 Hyper-V、内存完整性相关的冲突项以获得最佳性能。"}},{"@type":"Question","name":"电脑配置不高能运行雷电模拟器吗？","acceptedAnswer":{"@type":"Answer","text":"可以。最低双核 CPU、4GB 内存即可流畅运行日常应用与中小型游戏；运行大型 3D 手游时，建议使用四核以上 CPU、8GB 及以上内存，并安装在 SSD 固态硬盘上以获得最佳体验。"}},{"@type":"Question","name":"雷电模拟器可以多开吗？","acceptedAnswer":{"@type":"Answer","text":"可以。内置的雷电多开器支持同时运行多个相互独立的模拟器实例，并提供同步操作功能，轻松实现多账号管理、批量挂机与高效操作。"}}]}
@@ -88,12 +88,12 @@
       <h1 class="fs-title">雷电模拟器</h1>
       <p class="fs-sub">官方免费下载，在电脑上以更高帧率与更精准的键鼠操作畅玩安卓手游与应用。</p>
       <div class="fs-cta">
-        <div class="fs-btn" role="img" aria-label="下载雷电 14">
+        <a class="fs-btn" href="/download/" aria-label="下载雷电 14">
           <img src="/assets/hero/btn-14.webp" alt="" width="338" height="80" decoding="async">
           <img class="hover" src="/assets/hero/btn-14-hover.webp" alt="" width="338" height="80" loading="lazy" decoding="async">
           <span class="label"><b>下载雷电 14</b><small>最新版 · 免费下载</small></span>
-        </div>
-        <a class="fs-link" href="/#download">下载雷电 9 / 查看全部版本 →</a>
+        </a>
+        <a class="fs-link" href="/download/">下载雷电 9 / 查看全部版本 →</a>
       </div>
     </div>
 
@@ -102,11 +102,11 @@
       <div class="fs-mcopy">
         <p class="fs-mtitle">雷电模拟器随身助手</p>
         <p>手机电脑 一键同步 · 云端挂机 托管无忧</p>
-        <div class="fs-btn" role="img" aria-label="立即下载">
+        <a class="fs-btn" href="/download/" aria-label="立即下载">
           <img src="/assets/hero/btn-mobile.webp" alt="" width="220" height="55" decoding="async">
           <img class="hover" src="/assets/hero/btn-mobile-hover.webp" alt="" width="220" height="55" loading="lazy" decoding="async">
           <span class="label"><b>立即下载</b></span>
-        </div>
+        </a>
       </div>
     </div>
 
@@ -149,8 +149,7 @@
             <h2 id="download">下载雷电模拟器（最新版 LDPlayer 14）</h2>
             <p>雷电模拟器（LDPlayer）安卓模拟器全面支持 Windows 11/10/8.1/7。请通过官方网站获取安装包，安全无捆绑；详细安装方法见下方教程。</p>
             <div class="cta-row">
-              <!-- 替换 href="#" 为你的真实安装包下载地址（CDN 或对象存储直链） -->
-              <a class="btn btn-primary btn-block" href="#" rel="nofollow" data-download="ldplayer-latest">⬇ 下载雷电模拟器</a>
+              <a class="btn btn-primary btn-block" href="/download/">⬇ 下载雷电模拟器</a>
             </div>
             <p class="meta">版本：LDPlayer 14（最新版）· 体积约 570MB · 系统：Windows 11/10/8.1/7</p>
           </div>
@@ -189,7 +188,7 @@
       <section class="section" aria-labelledby="quick-install">
         <h2 id="quick-install">三步快速安装并开始使用</h2>
         <ol class="steps">
-          <li><h3>下载雷电模拟器安装包</h3><p>前往 <a href="/#download">下载页</a> 获取最新版安装程序并保存到电脑。</p></li>
+          <li><h3>下载雷电模拟器安装包</h3><p>前往 <a href="/download/">下载页</a> 获取最新版安装程序并保存到电脑。</p></li>
           <li><h3>运行并完成安装</h3><p>双击运行安装程序，按提示完成安装，可将安装路径自定义到 SSD 以提升速度。</p></li>
           <li><h3>登录账号并安装游戏</h3><p>启动雷电模拟器，登录账号后从内置商店或 APK 安装心仪的游戏即可开玩。详细图文见 <a href="/tutorials/how-to-install-ldplayer/">安装教程</a>。</p></li>
         </ol>
@@ -258,7 +257,7 @@
       <div class="footer-col">
         <h3>下载</h3>
         <ul>
-          <li><a href="/#download">雷电模拟器下载</a></li>
+          <li><a href="/download/">雷电模拟器下载</a></li>
           <li><a href="/ldplayer-for-pc/">电脑版下载</a></li>
           <li><a href="/ldplayer-windows-11/">Windows 11 版</a></li>
           <li><a href="/ldplayer-9/">雷电模拟器 9</a></li>

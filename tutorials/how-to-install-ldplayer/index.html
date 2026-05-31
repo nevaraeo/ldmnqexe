@@ -34,7 +34,7 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://ldmnqexe.com/"},{"@type":"ListItem","position":2,"name":"如何安装雷电模拟器","item":"https://ldmnqexe.com/tutorials/how-to-install-ldplayer/"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"雷电模拟器 LDPlayer","alternateName":"LDPlayer Android Emulator","operatingSystem":"Windows 11, Windows 10, Windows 8.1, Windows 7","applicationCategory":"GameApplication","applicationSubCategory":"Android Emulator","softwareVersion":"14","fileSize":"570MB","inLanguage":"zh-CN","url":"https://ldmnqexe.com/tutorials/how-to-install-ldplayer/","downloadUrl":"https://ldmnqexe.com/#download","screenshot":"https://ldmnqexe.com/assets/hero.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"雷电模拟器"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"雷电模拟器 LDPlayer","alternateName":"LDPlayer Android Emulator","operatingSystem":"Windows 11, Windows 10, Windows 8.1, Windows 7","applicationCategory":"GameApplication","applicationSubCategory":"Android Emulator","softwareVersion":"14","fileSize":"570MB","inLanguage":"zh-CN","url":"https://ldmnqexe.com/tutorials/how-to-install-ldplayer/","downloadUrl":"https://ldmnqexe.com/download/","screenshot":"https://ldmnqexe.com/assets/hero.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"雷电模拟器"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"安装雷电模拟器需要预留多少磁盘空间？","acceptedAnswer":{"@type":"Answer","text":"官方安装程序约 570MB，完整部署（含安卓系统镜像）建议预留至少 5GB 可用空间。若计划安装多款大型游戏，官方推荐预留 10GB 以上，并优先选择 SSD 固态硬盘以获得最佳读写表现。"}},{"@type":"Question","name":"安装进度长时间停滞应如何处理？","acceptedAnswer":{"@type":"Answer","text":"此类情况绝大多数源于 CPU 虚拟化（VT/SVM）未启用。请重启电脑进入 BIOS，启用 VT-x 或 SVM 选项并保存退出，随后重新运行官方安装程序即可顺利完成部署。"}},{"@type":"Question","name":"安装后提示「无法启动」该如何排查？","acceptedAnswer":{"@type":"Answer","text":"建议依次核查：1）BIOS 中是否已启用 VT；2）Windows 11 环境下是否与 Hyper-V 或内存完整性存在冲突；3）安装路径是否包含中文字符（官方推荐使用纯英文路径，如 D:\\LDPlayer）；4）临时关闭杀毒软件后重新安装。"}},{"@type":"Question","name":"首次启动耗时较长是否属于正常现象？","acceptedAnswer":{"@type":"Answer","text":"属于正常现象。首次启动需完成安卓系统镜像的初始化，耗时约 1～3 分钟，具体取决于硬件性能。后续启动速度将显著提升，配合 SSD 可进一步缩短启动耗时。"}},{"@type":"Question","name":"安装雷电模拟器是否必须使用 Google 账号？","acceptedAnswer":{"@type":"Answer","text":"并非必须。登录 Google 账号后可启用 Google Play 商店，应用获取更为便捷；若您计划通过 APK 文件安装游戏，无需登录账号即可正常运行。"}},{"@type":"Question","name":"安装多个版本是否会相互冲突？","acceptedAnswer":{"@type":"Answer","text":"不同主版本可以共存。官方建议将各版本分别安装至独立目录，并通过雷电多开器统一管理实例，以避免路径与配置相互干扰。"}}]}
@@ -99,7 +99,7 @@
               </tbody>
             </table>
           </div>
-          <p>核对配置无误后，请前往 <a href="/#download">雷电模拟器官方下载页</a> 获取最新版安装包。下载前可临时暂停杀毒软件的实时防护，以免安装包被误报拦截；安装完成后再行恢复即可。</p>
+          <p>核对配置无误后，请前往 <a href="/download/">雷电模拟器官方下载页</a> 获取最新版安装包。下载前可临时暂停杀毒软件的实时防护，以免安装包被误报拦截；安装完成后再行恢复即可。</p>
           <div class="tip"><p><strong>官方提示：</strong>安装路径建议采用纯英文目录，例如 <code>D:\LDPlayer</code>。路径中包含中文或特殊字符，可能导致个别游戏无法正常启动。</p></div>
         </section>
 
@@ -109,7 +109,7 @@
           <ol class="steps">
             <li>
               <h3>获取官方安装包</h3>
-              <p>访问 <a href="/#download">雷电模拟器官方下载页</a>，点击「下载雷电模拟器」按钮，浏览器即会下载一个约 570MB 的安装程序（扩展名通常为 <code>.exe</code>）。下载完成后，可在「下载」文件夹或桌面找到该文件。下载期间请保持网络连接稳定，以免因中断造成文件损坏。</p>
+              <p>访问 <a href="/download/">雷电模拟器官方下载页</a>，点击「下载雷电模拟器」按钮，浏览器即会下载一个约 570MB 的安装程序（扩展名通常为 <code>.exe</code>）。下载完成后，可在「下载」文件夹或桌面找到该文件。下载期间请保持网络连接稳定，以免因中断造成文件损坏。</p>
             </li>
             <li>
               <h3>运行安装程序</h3>
@@ -153,7 +153,7 @@
           <p>此类情况通常源于 CPU 虚拟化未启用，导致安卓镜像无法正常初始化。请重启电脑进入 BIOS，启用 VT-x（Intel）或 SVM（AMD）后重新运行安装程序。可参阅 <a href="/tutorials/enable-vt-for-ldplayer/">开启 VT 教程</a>。</p>
 
           <h3>安装程序被杀毒软件拦截</h3>
-          <p>部分杀毒软件会将模拟器的安装行为误判为风险。经 <a href="/#download">官方下载页</a> 获取的安装包是安全可信的。遇到拦截时，请选择「允许」或「信任此程序」，亦可临时关闭实时防护完成安装后再行恢复。可参阅 <a href="/faq/is-ldplayer-safe/">雷电模拟器是否安全</a>。</p>
+          <p>部分杀毒软件会将模拟器的安装行为误判为风险。经 <a href="/download/">官方下载页</a> 获取的安装包是安全可信的。遇到拦截时，请选择「允许」或「信任此程序」，亦可临时关闭实时防护完成安装后再行恢复。可参阅 <a href="/faq/is-ldplayer-safe/">雷电模拟器是否安全</a>。</p>
 
           <h3>安装完成却提示「不兼容」无法启动</h3>
           <p>请确认操作系统为 64 位版本（32 位系统不受支持），并检查是否同时启用了 Hyper-V 或 Windows Sandbox 等与 VT 互斥的功能。Windows 11 用户还需关闭内存完整性设置，以免与模拟器产生冲突。详情可参阅 <a href="/ldplayer-windows-11/">Windows 11 版本说明</a>。</p>
@@ -181,7 +181,7 @@
           <div class="faq">
             <div class="faq-item">
               <h3>安装雷电模拟器需要预留多少磁盘空间？</h3>
-              <p>官方安装程序约 570MB，完整部署（含安卓镜像）建议预留至少 5GB。若需安装多款大型游戏，推荐预留 10GB 以上并使用 SSD，详见 <a href="/#download">下载页的系统要求</a>。</p>
+              <p>官方安装程序约 570MB，完整部署（含安卓镜像）建议预留至少 5GB。若需安装多款大型游戏，推荐预留 10GB 以上并使用 SSD，详见 <a href="/download/">下载页的系统要求</a>。</p>
             </div>
             <div class="faq-item">
               <h3>安装进度长时间停滞应如何处理？</h3>
@@ -219,7 +219,7 @@
           <div class="grid grid-3">
             <div class="card link"><span class="kicker">必读</span><h3><a class="stretched" href="/tutorials/enable-vt-for-ldplayer/">如何开启 VT 虚拟化</a></h3><p>在 BIOS 中启用 Intel VT-x 与 AMD SVM 的分步指引。</p></div>
             <div class="card link"><span class="kicker">优化</span><h3><a class="stretched" href="/tutorials/ldplayer-lag-fix/">卡顿优化完整指南</a></h3><p>系统提升帧率与流畅度的实用方案。</p></div>
-            <div class="card link"><span class="kicker">下载</span><h3><a class="stretched" href="/#download">雷电模拟器下载</a></h3><p>获取最新版官方安装包与版本说明。</p></div>
+            <div class="card link"><span class="kicker">下载</span><h3><a class="stretched" href="/download/">雷电模拟器下载</a></h3><p>获取最新版官方安装包与版本说明。</p></div>
             <div class="card link"><span class="kicker">兼容</span><h3><a class="stretched" href="/ldplayer-windows-11/">Windows 11 专版指南</a></h3><p>Win11 环境下的兼容设置与注意事项。</p></div>
             <div class="card link"><span class="kicker">游戏</span><h3><a class="stretched" href="/games/free-fire-on-pc/">Free Fire 电脑版</a></h3><p>借助雷电模拟器在大屏上畅玩吃鸡。</p></div>
             <div class="card link"><span class="kicker">游戏</span><h3><a class="stretched" href="/games/pubg-mobile-on-pc/">PUBG Mobile 电脑版</a></h3><p>键鼠操控精准对枪的设置要点。</p></div>
@@ -240,7 +240,7 @@
         <div class="widget">
           <h2>相关下载</h2>
           <ul>
-            <li><a href="/#download">雷电模拟器下载</a></li>
+            <li><a href="/download/">雷电模拟器下载</a></li>
             <li><a href="/ldplayer-for-pc/">电脑版详情</a></li>
             <li><a href="/ldplayer-windows-11/">Windows 11 版本</a></li>
             <li><a href="/ldplayer-9/">雷电模拟器 9</a></li>
@@ -273,7 +273,7 @@
       <div class="footer-col">
         <h3>下载</h3>
         <ul>
-          <li><a href="/#download">雷电模拟器下载</a></li>
+          <li><a href="/download/">雷电模拟器下载</a></li>
           <li><a href="/ldplayer-for-pc/">电脑版下载</a></li>
           <li><a href="/ldplayer-windows-11/">Windows 11 版</a></li>
           <li><a href="/ldplayer-9/">雷电模拟器 9</a></li>
